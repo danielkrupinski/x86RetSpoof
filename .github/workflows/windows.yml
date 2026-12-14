@@ -12,7 +12,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     name: ${{ matrix.os }}.${{ matrix.toolset }}.${{ matrix.configuration }}
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
     - name: set toolset
       if: matrix.toolset == 'ClangCL'
       run: echo "toolset=-T ${{ matrix.toolset }}" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
