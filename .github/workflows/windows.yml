@@ -21,4 +21,4 @@ jobs:
     - name: build
       run: cmake --build build --config ${{ matrix.configuration }}
     - name: run unit tests
-      run: cd build && ctest --output-on-failure --schedule-random -j $env:NUMBER_OF_PROCESSORS
+      run: cd build && ctest -C ${{ matrix.configuration }} --output-on-failure --schedule-random -j $env:NUMBER_OF_PROCESSORS
