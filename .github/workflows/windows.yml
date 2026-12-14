@@ -6,7 +6,7 @@ jobs:
   build:
     strategy:
       matrix:
-        os: [windows-2019, windows-2022]
+        os: [windows-2022, windows-2025]
         toolset: [MSVC, ClangCL]
         configuration: [Debug, Release]
     runs-on: ${{ matrix.os }}
